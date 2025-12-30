@@ -1,0 +1,82 @@
+.Container {
+    max-width: 800px;
+    margin: 2rem auto;
+    justify-content: center;
+    align-items: center;
+    display: flex;
+    flex-direction: column;
+    height: 100%;
+  }
+
+  .Home_Container {
+    width: 1024px;
+    margin: 0 auto;
+    height: 100vh;
+    display: flex;
+    align-items: center;
+  }
+  
+  .Home_Wrapper {
+  display: flex;
+  flex-direction: column;
+  }
+  
+  .Home_Logo {
+    margin-bottom: 2rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+  
+  .Home_Button {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 1rem;
+  }
+  
+  .Home_CreateLink {
+    padding: 1rem;
+    width: 100%;
+    background-color: #43dbac;
+    color: white;
+    text-decoration: none;
+    border-radius: 5px;
+    text-align: center;
+    font-weight: 700;
+    font-size: 1.3rem;
+    box-shadow: 0 2px 4px 0 rgba(0,0,0,0.10);
+  }
+
+.Home_Widgets {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 2rem;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    color: #495057;
+}
+
+.Home_Clock {
+    font-size: 3rem;
+    font-weight: 300;
+    line-height: 1;
+    margin-bottom: 0.5rem;
+}
+
+.Home_Weather {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    font-size: 1.2rem;
+    background: rgba(0, 0, 0, 0.05);
+    padding: 0.5rem 1rem;
+    border-radius: 20px;
+}
+
+.Home_Weather i {
+    color: #44baf2; 
+    font-size: 1.4rem;
+}
